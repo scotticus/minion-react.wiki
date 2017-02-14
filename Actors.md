@@ -16,3 +16,4 @@ init_bonus (int)  | 0       | A positive or negative integer used to modify the 
 challenge (float) | 1       | A monster's challenge rating, ranging from 0.25 to ?
 unique (bool)     | false   | Is this a unique monster, where only one of them would appear in an encounter? 
 _initiative (int)_ | _0_      | _The current initiative value for the monster, in the current encounter. This will be rolled/entered on a per-encounter basis._ 
+source (str)      |         | Where did the monster come from? Most likely this would be a book + page number. Completely optional, but maybe a helpful reference for the DM at the table
