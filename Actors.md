@@ -1,9 +1,9 @@
 # Actors
 
-##Monster
+## Monster
 A monster is an actor (usually controlled by the DM) that serves as an antagonist for the player characters.
 
-###Monster properties
+### Monster properties
 (Properties in _italic_ are only present in the Encounter collection.)
 
 Key               | Default | Description
